@@ -29,7 +29,8 @@ export default function Home() {
           clarify that the current codebase is a little bit more than what I developed during last 5
           hours, the overall decisions for folder structures, ,theme configurations, modules,
           patterns and conventions, they all belong to that boilerplate, also I tried to delete many
-          parts of this boilerplate, those not serving my task today.
+          parts of this boilerplate, those not serving my task today. you can find and evaluate my
+          today work at src/app those are all new
         </p>
         <p>
           You can find a documentation for the original boilerplate at{' '}
